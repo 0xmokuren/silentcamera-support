@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>外部送信について | サイレントカメラ</title><meta name="robots" content="noindex"><link rel="stylesheet" href="style.css"></head><body>
+<header><span class="brand">サイレントカメラ</span><nav><a href="index.html">サポート</a><a href="privacy.html">プライバシーポリシー</a><a href="external-transmission.html">外部送信について</a></nav></header>
+<main>
+<div class="draft">【下書き】このページは下書きです。広告と利用状況の計測の部品（SDK）を入れる前のため、記載は確定していません。公開前にこの枠を削除してください。</div>
+<h1>外部送信について</h1>
+<p class="updated">電気通信事業法に基づく公表 ／ 制定日：2026年12月12日（下書き）</p>
+<p>サイレントカメラ（今後の版）は、利用者の端末から次の事業者へ情報を送ります。利用者の同意を得る画面は設けません。</p>
+<section><h2>送信先と送信する情報</h2>
+<div class="table-wrap"><table>
+<tr><th>送信先の事業者</th><th>サービス</th><th>送信される情報</th><th>利用目的</th></tr>
+<tr><td>Google LLC（アメリカ合衆国）</td><td>Firebase（Google アナリティクス 4）</td><td>
+<ul><li>本アプリが記録する出来事：撮影枚数、使った機能、広告の表示とクリック、購入と復元、アイコンの変更</li>
+<li>アプリを入れた端末ごとに割り当てられる識別番号（アプリインスタンス ID）</li>
+<li>アプリの利用開始や画面の表示の記録</li>
+<li>購入した商品の ID、名前、価格</li>
+<li>通信元の情報から推定した大まかな地域</li>
+<li>端末の機種、OS の版、アプリの版、言語などの端末情報（SDK 導入時に確認）</li></ul></td><td>利用状況の把握とアプリの改善</td></tr>
+<tr><td>Google LLC（アメリカ合衆国）</td><td>Google AdMob</td><td>
+<ul><li>表示した広告の情報と、広告への操作（クリックなど）</li>
+<li>端末を識別する番号（広告識別子 IDFA は使いません。それ以外の番号の有無は SDK 導入時に確認）</li>
+<li>不具合の記録</li>
+<li>起動時間などの性能の情報</li>
+<li>通信元の情報から推定した大まかな地域</li>
+<li>通信元の IP アドレス（SDK 導入時に確認）</li></ul></td><td>広告の表示、広告の効果の測定、不具合の調査</td></tr></table></div>
+<p><strong>送らない情報：</strong>写真や動画の内容、位置情報、読み取った文字や URL は送りません。</p>
+<p>Google LLC での情報の扱いは、<a href="https://policies.google.com/privacy">Google プライバシーポリシー</a>に従います。</p></section>
+<section><h2>確認の状況（下書き注記・公開前に削除）</h2>
+<ul>
+<li>AdMob の項目は、Google の公開文書（https://developers.google.com/admob/ios/privacy/data-disclosure）の記載に基づきます。同文書は、取得されうる情報として、不具合の記録、性能の情報、端末 ID、表示した広告、大まかな位置、広告への操作を挙げています。どれが標準で取得されるかは同文書からは確かめられず、SDK 導入時に確認します。</li>
+<li>Firebase の項目は、Google の文書（https://support.google.com/analytics/answer/10285841）に基づきます。同文書は、アプリインスタンス ID、大まかな位置、購入情報、アプリの利用開始や画面の表示を自動で集めると書いています。端末の機種や OS の版などは同文書で確かめられず、SDK 導入時に確認します。</li>
+<li>https://firebase.google.com/support/privacy には、アナリティクスで集める項目の記載はありませんでした。</li></ul></section>
+<section><h2>お問い合わせ</h2><p>お問い合わせ先：（準備中）</p></section>
+</main><footer>サイレントカメラ</footer></body></html>

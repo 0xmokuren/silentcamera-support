@@ -1,0 +1,21 @@
+:root{--paper:#f6f7f9;--ink:#1f2933;--muted:#5b6672;--line:#d9dee4;--accent:#2b4c7e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.9}
+a{text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+header,main,footer{max-width:840px;margin:auto;padding-left:24px;padding-right:24px;overflow-wrap:anywhere}
+header{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.brand{font-weight:700;font-size:19px}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.draft{background:#fff3cd;border:2px solid #b8860b;border-radius:8px;padding:14px 18px;margin:24px 0;font-weight:600}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.5;margin:24px 0 12px}
+h2{font-size:21px;line-height:1.6;margin:0 0 10px}
+section{margin-top:32px;padding-top:24px;border-top:1px solid var(--line)}
+.updated{color:var(--muted);font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:12px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;background:#fff}
+th{background:#e9edf2}
+.table-wrap{overflow-x:auto}
+dt{font-weight:700;margin-top:18px}
+dd{margin:4px 0 0}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:16px;padding-bottom:28px;font-size:12px;color:var(--muted)}
